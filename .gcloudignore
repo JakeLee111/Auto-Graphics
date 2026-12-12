@@ -1,0 +1,19 @@
+# Files gcloud run deploy --source skips when uploading.
+# This file replaces .gitignore for uploads, so library/ (your photos and
+# clips, kept off GitHub) is included in the Cloud Run image.
+.gcloudignore
+.git/
+.gitignore
+.env
+.venv/
+__pycache__/
+*.pyc
+.cursor/
+.DS_Store
+*.egg-info/
+exports/*
+!exports/.gitkeep
+temp/*
+!temp/.gitkeep
+usage_log.json
+tests/
